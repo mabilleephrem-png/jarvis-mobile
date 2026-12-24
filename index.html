@@ -208,7 +208,17 @@ function sendMessage() {
   let answer;
 
   const text = message.toLowerCase();
-
+if (text.includes("comment vas-tu")) {
+  answer = "Tous mes systèmes fonctionnent parfaitement. Merci de demander.";
+} else if (text.includes("qui t'a créé")) {
+  answer = "J'ai été créé par mon administrateur Ephrem.";
+} else if (text.includes("que sais-tu faire")) {
+  answer = "Je peux donner l'heure, la date, discuter et répondre à plusieurs commandes.";
+} else if (text.includes("merci")) {
+  answer = "Avec plaisir. Je suis toujours prêt à vous aider.";
+} else if (text.includes("quelle heure")) {
+  answer = "Il est actuellement " + new Date().toLocaleTimeString("fr-FR") + ".";
+} else {
   if (text.includes("bonjour") || text.includes("salut")) {
     answer = "Bonjour ! Tous les systèmes sont opérationnels.";
   } else if (text.includes("ton nom")) {
